@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PulsePing</string>
+    <string name="app_subtitle">ICMP Latency &amp; MTU Packet Diagnostics</string>
+    <string name="target_host_label">Target Host or IP</string>
+    <string name="target_host_hint">e.g., 8.8.8.8 or example.com</string>
+    <string name="quick_targets_label">Quick Targets</string>
+    <string name="packet_size_title">Packet Payload Size</string>
+    <string name="packet_size_step_label">Step Increment</string>
+    <string name="decrease_packet_size">Decrease packet size</string>
+    <string name="increase_packet_size">Increase packet size</string>
+    <string name="reset_packet_size">Reset to 56B</string>
+    <string name="start_ping">Start Ping</string>
+    <string name="stop_ping">Stop Ping</string>
+    <string name="clear_results">Clear</string>
+    <string name="ping_count_label">Count</string>
+    <string name="ping_interval_label">Interval</string>
+    <string name="ping_timeout_label">Timeout</string>
+    <string name="continuous_mode">Continuous</string>
+    <string name="stats_title">Telemetry Summary</string>
+    <string name="rtt_chart_title">Live RTT &amp; Packet Trace</string>
+    <string name="packet_log_title">ICMP Echo Log</string>
+    <string name="empty_state_title">Ready to Probe</string>
+    <string name="empty_state_desc">Adjust packet payload size with - / + step controls or MTU presets, then start pinging to measure RTT, jitter, and packet loss.</string>
+    <string name="stat_sent">Sent</string>
+    <string name="stat_received">Recv</string>
+    <string name="stat_loss">Loss</string>
+    <string name="stat_avg">Avg RTT</string>
+    <string name="stat_min">Min</string>
+    <string name="stat_max">Max</string>
+    <string name="stat_jitter">Jitter</string>
+    <string name="mtu_guide_title">MTU &amp; Header Guide</string>
+    <string name="detect_gateway">Gateway</string>
+    <string name="cd_app_banner">Network pulse telemetry graphic</string>
+    <string name="cd_target_icon">Target host</string>
+    <string name="cd_clear_host">Clear target host</string>
+    <string name="cd_copy_log">Copy ping log</string>
+</resources>

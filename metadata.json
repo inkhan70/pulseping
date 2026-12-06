@@ -1,0 +1,6 @@
+{
+  "name": "PulsePing",
+  "description": "ICMP ping & packet size MTU diagnostic utility with live latency telemetry and interactive packet size step controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
